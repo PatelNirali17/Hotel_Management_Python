@@ -22,10 +22,10 @@ class check_login(APIView):
             else:
                 return Response(
                     {"error": "Invalid username or password"},
-                    status=status.HTTP_401_UNAUTHORIZED
+                    status=401
                 )
         else:
-            return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
+            return Response(serializer.errors, status=400)
 
 
 class RoomList(APIView):
