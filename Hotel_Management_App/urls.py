@@ -18,6 +18,6 @@ from django.urls import path
 from . import views
 
 urlpatterns = [
-       path('rooms/', views.RoomList.as_view(), name='room-list'),
-
+       path('user/checklogin/', views.check_login.as_view(), name='check_login'),
+       path('rooms/getallrooms/', views.RoomList.as_view(), name='room-list'),
 ]
